@@ -4,7 +4,7 @@
 
 # Satoshi API
 
-**Stop overpaying Bitcoin fees. Know when to send.**
+Self-hosted Bitcoin fee estimates and mempool data for applications and AI tools.
 
 [![CI](https://github.com/Bortlesboat/bitcoin-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Bortlesboat/bitcoin-api/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/satoshi-api?color=orange)](https://pypi.org/project/satoshi-api/)
@@ -28,10 +28,12 @@
 
 ---
 
-Bad fee timing burns sats on every Bitcoin transaction. Satoshi API tells you when to send, what to pay, and whether to wait — combining multiple `estimatesmartfee` targets with real-time mempool state. Instead of just "4 sat/vB", you get "Fees are low. Good time to send." One `pip install`, self-hostable, open source.
+Satoshi API combines Bitcoin Core fee estimates for several confirmation targets with current mempool data. Run it on your own infrastructure and query it directly or through [bitcoin-mcp](https://github.com/Bortlesboat/bitcoin-mcp).
 
 > [!IMPORTANT]
-> The former hosted Satoshi API demo and x402 facilitator are paused. `bitcoinsapi.com` now runs a separate edge project, so this repo's endpoints are self-host only.
+> The former hosted demo and x402 facilitator are paused. The [BitcoinsAPI site](https://bitcoinsapi.com/about) runs a separate project. Older links on PyPI refer to the former demo. For interactive API docs, open `/docs` on your own instance.
+
+[Report a security issue privately](SECURITY.md) · [Dependency audits and tests](https://github.com/Bortlesboat/bitcoin-api/actions/workflows/ci.yml) · [Self-hosting guide](docs/self-hosting.md)
 
 ## Install & Run
 
@@ -124,7 +126,7 @@ The export joins local `fee_history` observations to the next `1-6` confirmed bl
 
 ## Contributing
 
-Issues and PRs welcome. Run the test suite before submitting:
+For sensitive reports, follow the [private reporting policy](SECURITY.md). For other bugs, open an issue with a reproducible example. CI runs a dependency audit and tests with coverage on Python 3.10, 3.11 and 3.12. Run the suite locally before submitting a change.
 
 ```bash
 pip install -e ".[dev]"

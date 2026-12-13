@@ -11,7 +11,10 @@
 
 **Do not open a public GitHub issue for security vulnerabilities.**
 
-Email **api@bitcoinsapi.com** with:
+Email **api@bitcoinsapi.com** with `bitcoin-api` in the subject. Andrew Barnes ([@Bortlesboat](https://github.com/Bortlesboat)) maintains this repository. For a problem specific to the separate MCP client-facing server, use [bitcoin-mcp's reporting policy](https://github.com/Bortlesboat/bitcoin-mcp/blob/main/SECURITY.md).
+
+Include your package version or commit and the following information. Replace real API keys, RPC credentials, private URLs and wallet data with placeholders. Please do not attach unredacted logs.
+
 - Description of the vulnerability
 - Steps to reproduce
 - Potential impact

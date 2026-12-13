@@ -1,9 +1,13 @@
 # Satoshi API -- Scope of Work
 
 **Version:** 0.3.4
-**Date:** 2026-09-07
+**Date:** 2026-12-13
 **Author:** Bortlesboat
 **Status:** Self-hostable source; project-operated hosted demo and facilitator paused
+
+### Maintenance update — December 13, 2026
+
+The [README](../README.md) distinguishes the self-hosted service from the separate public site and links to the [private reporting policy](../SECURITY.md) and CI results. The source checkout uses the MCP SDK 2.x for its optional HTTP endpoint. The reporting policy identifies the maintainer, distinguishes bitcoin-api from bitcoin-mcp and explains how to redact reports.
 
 ### Maintenance update — September 7, 2026
 
